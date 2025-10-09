@@ -15,9 +15,3 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Sajeedahk&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-
----
-[![](https://visitcount.itsvg.in/api?id=sajeedahk&icon=0&color=5)](https://visitcount.itsvg.in)
