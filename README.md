@@ -5,7 +5,7 @@
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sajeedah-kalloo) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sajeedahkalloo2@gmail.com) [![Portfolio](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](https://sajeedahk.github.io/Portfolio/)) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sajeedah-kalloo) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sajeedahkalloo2@gmail.com) [![Portfolio](https://img.shields.io/badge/devdotto-D14836?logo=devdotto&logoColor=white)](https://sajeedahk.github.io/Portfolio/)
 
 
 # 💻 Tech Stack:
