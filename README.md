@@ -1,6 +1,6 @@
 ## Bonjour, je suis Sajeedah 
 
-🎓 Étudiante en BTS SIO option SLAM, passionnée par la data et le développement.  <br>
+🎓 Diplômé d'un BTS services informatiques aux organisations (SIO option SLAM), je suis à la recherche d'une alternance en data.  <br>
 💡 J’aime transformer les données en informations utiles et créer des solutions techniques simples et efficaces. <br>
 
 
